@@ -1,0 +1,3 @@
+Cause to be frank, all the other anime database services are trash, so why bother. We want to create an information hub, that other services can then use to display the highest quality information. Why waste your time with MAL when it's so ugly. Why waste time with Kitsu when it's db is so incomplete.
+
+This way we can get the best of both worlds. The most complete database hub, that is easily viewable and editable. With the option of displaying it however we want.
